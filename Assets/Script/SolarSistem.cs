@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class NewBehaviourScript : MonoBehaviour
 {
+    #region public variables
     //Iniciar sistema solar
     public bool iniciarSistemaSolar = false;
 
@@ -21,7 +22,9 @@ public class NewBehaviourScript : MonoBehaviour
     //public float
     public float velocidadRotacion;
     public float velocidadTraslacion;
+    #endregion
 
+    #region private variables
     //private float distancia de los planetas al sol
     private float distanciaMercurio = 0.644f;
     private float distanciaVenus = 1.2f;
@@ -51,9 +54,10 @@ public class NewBehaviourScript : MonoBehaviour
     private float velocidadTraslacionSaturno = 0.11f;
     private float velocidadTraslacionUrano = 0.07f;
     private float velocidadTraslacionNeptuno = 0.06f;
+    #endregion
 
-
-    // Start is called before the first frame update
+    #region Start and Update methods
+    // Start usado para preparar la simulacion del sistema solar
     void Start()
     {
         //preparar sistema solar
@@ -73,7 +77,7 @@ public class NewBehaviourScript : MonoBehaviour
 
     }
 
-    // Update is called once per frame
+    // Update usado para la rotacion y traslacion de los planetas
     void Update()
     {
         if (iniciarSistemaSolar == true)
@@ -103,4 +107,5 @@ public class NewBehaviourScript : MonoBehaviour
         }
 
     }
+    #endregion
 }
