@@ -6,7 +6,7 @@ public class Job : MonoBehaviour
 {
     public string title;
     public int stressLevel; // Escala del 1 al 10
-    private string _requiredSkill;
+    public string _requiredSkill;
 
     //Metodos de la clase Job
     public string GetJobDescription()

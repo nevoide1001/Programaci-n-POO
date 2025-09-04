@@ -5,24 +5,27 @@ using UnityEngine;
 public class Cat : MonoBehaviour
 {
     //Atributos de la clase Cat
-    public string name;
+    public string catName;
     public Job job;
-    private Universe _originUniverse;
+    public Universe _originUniverse;
 
     //Metodos de la clase Cat
     public void PerformJob()
     {
-        Debug.Log($"{name} está trabajando como {job.title} y sufre un estrés de nivel {job.stressLevel}.");
+        Debug.Log($"{catName} está trabajando como {job.title}");
+        Debug.Log(job.GetJobDescription()); 
+        Debug.Log($"¿Es estresante? {job.IsStressful()}");
     }
 
-    public string GetUniverseInfo()
+    public void GetUniverseInfo()
     {
-        return $"Vengo de {_originUniverse.category}, donde {_originUniverse.physicalLaw}";
+        Debug.Log($"{catName} viene de {_originUniverse.DescribeUniverse()}");
+        Debug.Log($"¿Es estable? {_originUniverse.IsStable()}");
     }
 
     public void ChangeJob(Job newJob)
     {
         job = newJob;
-        Debug.Log($"{name} ha cambiado de trabajo a {job.title}.");
+        Debug.Log($"{catName} ha cambiado de trabajo a {job.title}.");
     }
 }

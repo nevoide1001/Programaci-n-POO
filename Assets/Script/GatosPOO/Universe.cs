@@ -6,7 +6,7 @@ public class Universe : MonoBehaviour
 {
     public string category;
     public string physicalLaw;
-    private int _chaosLevel; // Escala del 1 al 100
+    public int _chaosLevel; // Escala del 1 al 100
 
     //Metodos de la clase Universe
     public string DescribeUniverse()
@@ -16,6 +16,6 @@ public class Universe : MonoBehaviour
 
     public bool IsStable()
     {
-        return _chaosLevel < 50;
+        return _chaosLevel > 50;
     }
 }
